@@ -4,8 +4,8 @@ export const intermediateLevel: Level = {
     id: "intermediate",
     name: "Intermediate",
     description: "Build your confidence",
-    icon: "🚀",
-    gradient: "accent",
+    icon: "/icons/intermediate.jpg",
+    gradient: "primary",
     sections: [
         {
             id: "students-book",

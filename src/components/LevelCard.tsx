@@ -21,7 +21,13 @@ export const LevelCard = ({ level, description, icon, onClick, gradient }: Level
       )}
     >
       <div className="flex items-center gap-4">
-        <div className="text-5xl">{icon}</div>
+        <div className="text-5xl flex items-center justify-center">
+          {icon.startsWith('/') || icon.startsWith('http') ? (
+            <img src={icon} alt={level} className="w-16 h-16 object-contain rounded-lg" />
+          ) : (
+            icon
+          )}
+        </div>
         <div className="flex-1">
           <h3 className="text-xl font-bold text-primary-foreground mb-1">{level}</h3>
           <p className="text-sm text-primary-foreground/90">{description}</p>

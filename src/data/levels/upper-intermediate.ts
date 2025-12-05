@@ -5,7 +5,7 @@ export const upperIntermediateLevel: Level = {
     name: "Upper-Intermediate",
     description: "Master the language",
     icon: "🎓",
-    gradient: "accent",
+    gradient: "primary",
     sections: [
         {
             id: "students-book",

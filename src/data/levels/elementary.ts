@@ -4,8 +4,8 @@ export const elementaryLevel: Level = {
     id: "elementary",
     name: "Elementary",
     description: "Build your foundation",
-    icon: "🌿",
-    gradient: "accent",
+    icon: "/icons/elementary.jpg",
+    gradient: "primary",
     sections: [
         {
             id: "students-book",

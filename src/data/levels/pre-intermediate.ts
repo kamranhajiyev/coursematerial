@@ -4,7 +4,7 @@ export const preIntermediateLevel: Level = {
     id: "pre-intermediate",
     name: "Pre-Intermediate",
     description: "Expand your skills",
-    icon: "🌳",
+    icon: "/icons/preinter.jpg",
     gradient: "primary",
     sections: [
         {

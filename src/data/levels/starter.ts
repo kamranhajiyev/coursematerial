@@ -4,7 +4,7 @@ export const starterLevel: Level = {
     id: "starter",
     name: "Starter",
     description: "Start your English journey",
-    icon: "🌱",
+    icon: "/icons/sta.jpg",
     gradient: "primary",
     sections: [
         {
