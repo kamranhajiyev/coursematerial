@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
-import { Play, Pause, SkipBack, SkipForward, Volume2, VolumeX, FileText, Gauge } from "lucide-react";
+import { Play, Pause, SkipBack, SkipForward, Volume2, VolumeX, FileText, Gauge, Rewind, FastForward } from "lucide-react";
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
 import {
   DropdownMenu,
@@ -100,6 +100,24 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
     }
   };
 
+  const skipBackward = () => {
+    if (audioRef.current) {
+      audioRef.current.currentTime = Math.max(0, audioRef.current.currentTime - 1);
+    }
+  };
+
+  const skipForward = () => {
+    if (audioRef.current) {
+      const duration = audioRef.current.duration;
+      const newTime = audioRef.current.currentTime + 1;
+      if (!isNaN(duration)) {
+        audioRef.current.currentTime = Math.min(duration, newTime);
+      } else {
+        audioRef.current.currentTime = newTime;
+      }
+    }
+  };
+
   const formatTime = (time: number) => {
     const minutes = Math.floor(time / 60);
     const seconds = Math.floor(time % 60);
@@ -193,6 +211,26 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
           </DropdownMenuContent>
         </DropdownMenu>
 
+        {/* Skip Controls */}
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={skipBackward}
+          className="h-10 px-3 gap-2 hover:bg-secondary"
+        >
+          <Rewind className="h-4 w-4" />
+          <span className="text-xs">1s</span>
+        </Button>
+        <Button
+          variant="outline"
+          size="sm"
+          onClick={skipForward}
+          className="h-10 px-3 gap-2 hover:bg-secondary"
+        >
+          <span className="text-xs">1s</span>
+          <FastForward className="h-4 w-4" />
+        </Button>
+
         {/* Volume Control */}
         <Button
           variant="ghost"
@@ -215,7 +253,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
         />
       </div>
 
-      {/* AudioScript */}
+      {/* Transcript */}
       {transcript && (
         <Collapsible open={showTranscript} onOpenChange={setShowTranscript} className="mt-4">
           <CollapsibleTrigger asChild>
@@ -224,16 +262,38 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
               className="w-full flex items-center justify-center gap-2"
             >
               <FileText className="h-4 w-4" />
-              {showTranscript ? "Hide AudioScript" : "Show AudioScript"}
+              {showTranscript ? "Hide Transcript" : "Show Transcript"}
             </Button>
           </CollapsibleTrigger>
           <CollapsibleContent className="mt-3">
-            <div className="p-4 rounded-lg bg-muted/50 border border-border">
-              <p className="text-sm text-foreground leading-relaxed whitespace-pre-wrap">{transcript}</p>
+            <div className="rounded-xl bg-card border border-border overflow-hidden shadow-sm">
+              <div className="flex items-center gap-2 p-4 border-b border-border">
+                <div className="w-1 h-6 bg-primary rounded-full" />
+                <h4 className="text-base font-bold text-foreground">Transcript</h4>
+              </div>
+              <div className="p-4 max-h-96 overflow-y-auto custom-scrollbar">
+                <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-wrap">{transcript}</p>
+              </div>
             </div>
           </CollapsibleContent>
         </Collapsible>
       )}
+
+      <style jsx>{`
+        .custom-scrollbar::-webkit-scrollbar {
+          width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+          background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+          background: hsl(var(--muted-foreground) / 0.3);
+          border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+          background: hsl(var(--muted-foreground) / 0.5);
+        }
+      `}</style>
     </Card>
   );
 };
