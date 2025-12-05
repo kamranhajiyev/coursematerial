@@ -53,7 +53,7 @@ export const VideoPlayer = ({ title, videoUrl, transcript, onBack }: VideoPlayer
             Your browser does not support the video tag.
           </video>
         </div>
-        
+
         <div className="p-6 space-y-4">
           <div className="flex items-center justify-between">
             <div>
@@ -73,11 +73,11 @@ export const VideoPlayer = ({ title, videoUrl, transcript, onBack }: VideoPlayer
               </Button>
             )}
           </div>
-          
+
           {showTranscript && transcript && (
             <div className="mt-4 p-4 bg-muted/50 rounded-lg border border-border">
               <h4 className="text-sm font-semibold text-foreground mb-2">Transcript</h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-wrap">
                 {transcript}
               </p>
             </div>

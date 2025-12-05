@@ -1,0 +1,63 @@
+﻿MD = Mr Davies     G = Gavin     P = Pamela      Sm = Smithy
+GD = Gavin's dad      OH = Owain Hughes     B = Bryn
+MV = Man's voice      OW = Office worker
+MD:	Gavin. Huw Davies. Welcome to Cardiff.
+G:	Mr Davies. Good to see you again.
+MD:	Oh please, call me Huw. Now, is this your first office of your own?
+G:	Yeah, it is.
+MD:	Excellent news! I tell you what, call maintenance and get them to stick this on your door. It's a big moment.
+G:	Aw, cheers. Thanks!
+MD:	Now, I'll take you round in a bit, show you what's what and who's who. Did you get your welcome pack?
+G:	Er ... yeah. I think so.
+MD:	Excellent news. Get that. Could be important. Phone system: real easy. Boom, boom, and then Line 1. Go.
+G:	Er ... Gavin Shipman.
+P:	Hello my little prince.
+G:	Hiya. Look, um ...
+P:	How's it going, darling? Are people being nice to you?
+G:	It's my mother. I'm just with my new boss.
+P:	What's he like?
+G:	Look, I'll call you at lunch or after work when it's not on the company's time.
+P:	All right. Well, call me on the ...
+G:	Sorry about that.
+MD:	Hey, listen ... everyone has to take a personal call once in a while. And when it's family, it's family. Right. You're on your own with this one. Go for it.
+G:	Hello, Gavin Shipman.
+GD:	Are you all right, mate?
+G:	It's my dad. Er, Dad, I'm actually with my boss.
+GD:	Oop. Apologies. Say no more. Call me later.
+G:	Cheers. See ya. I'm so sorry about that. It's just, you know with the move down here and that.
+MD:	Listen, I completely understand.
+G:	Gavin Shipman.
+Sm: 	Gavilah!
+G:	Right. Ready when you are.
+MD:	Excellent news. OK. Let's show you around.
+OH:	Huw!
+MD:	Ah! Now here's somebody you've not met yet. Owain Hughes. Owain heads up the website.
+G:	Hi. Nice to meet you. Gavin Shipman.
+OH:	Owain Hughes. 
+MV:	Gavin! Gavin! They won't let me in! I wanted to surprise you! Got you a packed lunch.
+G:	Bryn, I don't need a ... I'm sorry. This is my uncle ... -in-law.
+B:	I'll see you, Gav.
+OH:	Bye, Bryn.
+MD:	See you.
+OW:	Mr Shipman? A parcel for you, just arrived.
+G:	Oh, thanks.
+MD:	Open it, then!
+
+
+
+  Intermediate Unit 4 DVD script
+
+
+
+
+
+
+
+
+PHOTOCOPIABLE (c) Pearson Education Limited 2015
+	
+
+
+
+
+

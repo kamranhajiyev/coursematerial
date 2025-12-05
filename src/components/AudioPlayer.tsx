@@ -109,7 +109,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
   return (
     <Card className="p-6 bg-gradient-to-br from-card via-card to-card/95 shadow-xl border-2">
       <audio ref={audioRef} src={audioSrc} />
-      
+
       <div className="mb-6">
         <h3 className="text-xl font-bold text-foreground mb-1">{title}</h3>
         <div className="flex items-center gap-2 text-xs text-muted-foreground">
@@ -118,7 +118,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
           </span>
         </div>
       </div>
-      
+
       {/* Progress Bar */}
       <div className="mb-6">
         <Slider
@@ -141,7 +141,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
         >
           <SkipBack className="h-7 w-7" />
         </Button>
-        
+
         <Button
           size="icon"
           onClick={togglePlay}
@@ -153,7 +153,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
             <Play className="h-9 w-9 ml-1" />
           )}
         </Button>
-        
+
         <Button
           variant="ghost"
           size="icon"
@@ -229,7 +229,7 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
           </CollapsibleTrigger>
           <CollapsibleContent className="mt-3">
             <div className="p-4 rounded-lg bg-muted/50 border border-border">
-              <p className="text-sm text-foreground leading-relaxed">{transcript}</p>
+              <p className="text-sm text-foreground leading-relaxed whitespace-pre-wrap">{transcript}</p>
             </div>
           </CollapsibleContent>
         </Collapsible>

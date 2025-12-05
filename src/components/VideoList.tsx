@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Download, Video, Play } from "lucide-react";
+import { ArrowLeft, Video, Play } from "lucide-react";
 import { VideoItem } from "@/data/lessons";
 import { useState } from "react";
 import { VideoPlayer } from "./VideoPlayer";
@@ -64,16 +64,7 @@ export const VideoList = ({ level, videos, onBack }: VideoListProps) => {
                     <Play className="h-5 w-5" />
                   </Button>
                 )}
-                <Button
-                  size="icon"
-                  variant="outline"
-                  asChild
-                  className="h-10 w-10"
-                >
-                  <a href={video.downloadUrl} download>
-                    <Download className="h-5 w-5" />
-                  </a>
-                </Button>
+
               </div>
             </div>
           </Card>

@@ -1,0 +1,22 @@
+﻿CM = Customs man     D = Detective     T = Thief
+CM:	Excuse me, sir, could you follow me, please?
+T:		Can I just ...
+D:		I want him followed.
+
+
+  Intermediate Unit 2 DVD script
+
+
+
+
+
+
+
+
+PHOTOCOPIABLE (c) Pearson Education Limited 2015
+	
+
+
+
+
+
