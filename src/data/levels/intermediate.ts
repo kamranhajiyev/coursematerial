@@ -11,7 +11,7 @@ export const intermediateLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "recordings",
-            icon: "📖",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
@@ -159,7 +159,7 @@ export const intermediateLevel: Level = {
             id: "workbook",
             name: "Workbook",
             type: "recordings",
-            icon: "📝",
+            icon: "🎧",
             units: [
                 {
                     id: 1,

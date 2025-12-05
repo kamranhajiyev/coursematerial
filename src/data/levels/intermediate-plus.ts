@@ -11,7 +11,7 @@ export const intermediatePlusLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "music",
-            icon: "📖",
+            icon: "🎧",
             lessons: [
                 { id: 18, title: "Negotiations & Discussions", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `Let's negotiate the terms. What are your requirements? We need better conditions. I understand your position. Perhaps we can compromise. What do you propose? Let me make a counteroffer.` },
                 { id: 19, title: "Cultural Topics", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `Different cultures have unique traditions. In my country, we celebrate many festivals. Tell me about your customs. That's fascinating. Cultural exchange enriches our understanding. I completely agree.` },
@@ -21,7 +21,7 @@ export const intermediatePlusLevel: Level = {
             id: "workbook",
             name: "Workbook",
             type: "music",
-            icon: "📝",
+            icon: "🎧",
             lessons: [
                 { id: 20, title: "Complex Descriptions", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `The building is remarkably modern. Its architecture is stunning. The interior design is sophisticated. Every detail has been carefully considered. The atmosphere is both elegant and welcoming.` },
                 { id: 21, title: "Arguments & Debates", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `I'd like to argue that technology benefits society. On the contrary, it has some drawbacks. Let me present evidence. Your points are valid, but consider this. We must weigh the pros and cons carefully.` },

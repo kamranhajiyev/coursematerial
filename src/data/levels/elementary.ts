@@ -11,7 +11,7 @@ export const elementaryLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "recordings",
-            icon: "📖",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
@@ -2279,7 +2279,7 @@ I'll call you back straight away.` },
             id: "workbook",
             name: "Workbook",
             type: "recordings",
-            icon: "📝",
+            icon: "🎧",
             units: [
                 {
                     id: 1,

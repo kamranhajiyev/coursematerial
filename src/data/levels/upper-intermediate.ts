@@ -11,7 +11,7 @@ export const upperIntermediateLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "music",
-            icon: "📖",
+            icon: "🎧",
             lessons: [
                 { id: 22, title: "Academic Discussions", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `According to recent research, the hypothesis suggests. The data indicates a correlation. We must analyze the methodology critically. The findings are statistically significant. Further investigation is warranted.` },
                 { id: 23, title: "Formal Presentations", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `Good afternoon, ladies and gentlemen. Today I'll be presenting our quarterly results. As you can see from this chart. The implications are considerable. To summarize the key points. Thank you for your attention.` },
@@ -21,7 +21,7 @@ export const upperIntermediateLevel: Level = {
             id: "workbook",
             name: "Workbook",
             type: "music",
-            icon: "📝",
+            icon: "🎧",
             lessons: [
                 { id: 24, title: "Critical Analysis", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `Upon closer examination, we discover. The author's argument lacks sufficient evidence. Nevertheless, certain aspects merit consideration. The underlying assumptions require scrutiny. We must evaluate objectively.` },
                 { id: 25, title: "Nuanced Expressions", audioSrc: "https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav", transcript: `It could be argued that. To some extent, this appears valid. Conversely, one might contend. The situation is rather complex. There are subtle distinctions to consider. The matter remains somewhat ambiguous.` },

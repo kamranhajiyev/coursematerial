@@ -11,7 +11,7 @@ export const starterLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "recordings",
-            icon: "📖",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
@@ -2090,7 +2090,7 @@ After four months I played guitar really well. I still play every day.` },
             id: "workbook",
             name: "Workbook",
             type: "recordings",
-            icon: "📝",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
@@ -2582,9 +2582,8 @@ M:	Quick!` },
             type: "books",
             icon: "📚",
             books: [
-                { id: 1, title: "Beginner English Grammar", downloadUrl: "#", format: "PDF" },
-                { id: 2, title: "Essential Vocabulary Guide", downloadUrl: "#", format: "PDF" },
-                { id: 3, title: "Practice Workbook", downloadUrl: "#", format: "PDF" },
+                { id: 1, title: "Student's Book", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/sta/Speakout%20Starter%20Students_Book%202nd.pdf", format: "PDF" },
+                { id: 2, title: "Workbook", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/sta/Workbook_with_key.pdf", format: "PDF" },
             ],
         },
     ],

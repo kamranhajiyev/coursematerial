@@ -11,7 +11,7 @@ export const preIntermediateLevel: Level = {
             id: "students-book",
             name: "Student's Book",
             type: "recordings",
-            icon: "📖",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
@@ -1434,7 +1434,7 @@ Could you recommend somewhere to visit?` },
             id: "workbook",
             name: "Workbook",
             type: "recordings",
-            icon: "📝",
+            icon: "🎧",
             units: [
                 {
                     id: 1,
