@@ -50,6 +50,18 @@ export const AudioPlayer = ({ title, audioSrc, transcript, onNext, onPrevious }:
     };
   }, []);
 
+  // Autoplay when audio source changes
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.play()
+        .then(() => setIsPlaying(true))
+        .catch((e) => {
+          console.log("Autoplay prevented", e);
+          setIsPlaying(false);
+        });
+    }
+  }, [audioSrc]);
+
   const togglePlay = () => {
     if (audioRef.current) {
       if (isPlaying) {

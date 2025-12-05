@@ -2780,8 +2780,8 @@ T:	It's a real relief to have done this today. I do feel like I've accomplished 
             type: "books",
             icon: "📚",
             books: [
-                { id: 4, title: "Elementary Grammar Essentials", downloadUrl: "#", format: "PDF" },
-                { id: 5, title: "Everyday Vocabulary", downloadUrl: "#", format: "PDF" },
+                { id: 1, title: "Student's Book", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/ele/Speakout_Elementary_Students_Book_2015_2nd_176p.pdf", format: "PDF" },
+                { id: 2, title: "Workbook", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/ele/Speakout-Elementary-Workbook-With-Key-2015-2nd-96p.pdf", format: "PDF" },
             ],
         },
     ],

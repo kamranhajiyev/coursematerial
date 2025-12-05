@@ -1893,8 +1893,8 @@ N:	After go-karting, Lewis moved on to Formula Three, which is two levels below 
             type: "books",
             icon: "📚",
             books: [
-                { id: 6, title: "Pre-Intermediate Grammar Guide", downloadUrl: "#", format: "PDF" },
-                { id: 7, title: "Phrasal Verbs Handbook", downloadUrl: "#", format: "PDF" },
+                { id: 1, title: "Student's Book", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/pre/Students%20book%202nd.pdf", format: "PDF" },
+                { id: 2, title: "Workbook", downloadUrl: "https://pub-7ab0a901ed9f4c42b823e381568ed0fa.r2.dev/pdf/pre/Speakout_pre_intermediate_workbook%202nd.pdf", format: "PDF" },
             ],
         },
     ],
